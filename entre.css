@@ -1,0 +1,242 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f4f4f4c4;
+}
+
+.cabeza {
+    background-color: #19508a; 
+    color: white;
+    padding: 15px 20px;
+    display: flex;   /*lo vuelve casi como una tabla*/
+    justify-content: space-between; /*hace que el primer elemento se haga a un lado y el otro al otra lado poniendo un espacio maximo*/
+    align-items: center;
+}
+
+.cabeza .logo {
+    font-size: 1.0em;
+    font-weight: bold;  /*para ponerlo en negrita*/
+}
+.logo-img {
+    height: 40px;
+    max-width: 100%;
+    vertical-align: middle;
+}
+
+.cabeza nav ul {
+    list-style: none;  /*hace que desaparescan los puntos de la lista*/
+    display: flex;
+}
+
+.cabeza nav ul li a {   /*esos selectores van dirigidas solo a los enlaces <a>*/
+    color: white;
+    text-decoration: none;
+    padding: 0 15px;
+    display: block;     /*da mas area de click al menu*/
+}
+
+.titulo {
+    background-color: #e9ecef;
+    color: #fffcfc;
+    padding: 100px 20px;
+    text-align: center;
+    /* Fondo de Imagen */
+    background-image: url('redes2.jpg'); 
+    background-size: cover; /*  Asegura que la imagen cubra todo el contenedor */
+    background-position: center center; /*  Centra la imagen */
+    background-repeat: no-repeat; /*  Evita que la imagen se repita */
+
+}
+
+.titulo h1 {
+    margin-bottom: 10px;
+    font-size: 2.5em;
+    color: white;
+}
+
+.videito {
+    margin-top: 30px;
+}
+
+.videito video {
+    max-width: 100%; /* Asegura que el video se adapte */
+    height: auto;
+    border-radius: 8px;
+}
+
+.descripcion {
+    margin-top: 10px;
+    font-style: italic;
+    color: #ffffff;
+}
+
+
+.tarjeta, .chambas, .llamaditas {
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: auto;
+    text-align: center;
+}
+
+.tarjeta h2, .chambas h2, .llamaditas h2 {
+    margin-bottom: 30px;
+    border-bottom: 3px solid #007bff;
+    display: inline-block;    /*esto hace que la linea este solo en el contenido */
+    padding-bottom: 5px;
+}
+
+.tarjeta1 {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.tarjeta1 img {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+    height: auto;
+}
+
+.tarjeta1 h3 {
+    color: #007bff;
+    margin-bottom: 10px;
+}
+
+.ingeniero {
+    max-width: 100%; 
+    height: auto;
+    margin-top: 15px;
+    border-radius: 4px;
+}
+
+/*proyectos*/
+.proyectos-cuadros {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;   /*espacio entre los cuadros*/
+    margin-top: 30px;
+    flex-wrap: wrap; /* hace que el contenido no desaparesca compactandolo */
+}
+
+
+
+.cuadro {
+    /* Mantiene la distribución de 3 por fila */
+    flex: 1 1 30%; /* flexgrow:hace crecer la tarjeta , flexshrink:lo contrario, flexbasis:tamaño base para distribuir*/
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    text-align: center;
+    margin-bottom: 20px; /* Para asegurar el espacio en móvil */
+}
+
+.img1 {
+    width: 100%; /*ocupa el 100% del contenedor*/
+    height: 180px; 
+    object-fit: cover; /*para que encaje la imagen en el espacio dado*/
+    border-radius: 4px;
+    margin-bottom: 15px;
+}
+
+/* estilo boton */
+.cuadro a {
+    display: inline-block;
+    background-color: #007bff;
+    color: white;
+    padding: 8px 15px;
+    text-decoration: none;
+    border-radius: 4px;
+    margin-top: 15px;
+    font-weight: bold;
+}
+.proyectos-cuadros a:hover {
+    background-color: #0056b3;
+}
+
+
+.llamaditas form {
+    max-width: 500px;
+    margin: 0 auto;
+    text-align: left;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.llamaditas label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.llamaditas input[type="text"], 
+.llamaditas input[type="email"],
+.llamaditas textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.llamaditas button {
+    background-color: #28a745;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    margin-top: 20px;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+.llamaditas button:hover {
+    background-color: #218838;
+}
+
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+footer a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+/*para adaptar a moviles*/
+@media (max-width: 768px) {
+    .cabeza {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .cabeza nav ul {
+        flex-direction: column;
+        width: 100%;
+        padding-top: 10px;
+    }
+
+    .cabeza nav ul li {
+        margin: 5px 0;
+    }
+    
+}
